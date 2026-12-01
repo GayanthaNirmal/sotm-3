@@ -1,0 +1,4 @@
+<?php
+if (is_page('about')) { include get_template_directory() . '/template-about.php'; return; }
+if (is_page('work')) { include get_template_directory() . '/template-work.php'; return; }
+?><!DOCTYPE html><html <?php language_attributes(); ?>><head><meta charset="<?php bloginfo('charset'); ?>"><meta name="viewport" content="width=device-width, initial-scale=1"><?php wp_head(); ?></head><body <?php body_class('body'); ?>><main class="main-wrapper" style="padding:8rem 4rem;"><h1 class="header-headline"><?php the_title(); ?></h1><div class="case-high-text"><?php while(have_posts()): the_post(); the_content(); endwhile; ?></div></main><?php wp_footer(); ?></body></html>
